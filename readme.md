@@ -10,11 +10,11 @@
 
 To set up the email server, you will need to configure the followings settings:
 
-1. export MAIL_SERVER=<smtp server>
+1. export MAIL_SERVER=`<smtp server>`
 2. export export MAIL_PORT=587
 3. export MAIL_USE_TLS=1
-4. export MAIL_USERNAME=<your-username>
-5. export MAIL_PASSWORD=<your-password>
+4. export MAIL_USERNAME=`<your-username>`
+5. export MAIL_PASSWORD=`<your-password>`
 
 For Windows, use set instead of export.
 
