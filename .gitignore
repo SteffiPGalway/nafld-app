@@ -32,3 +32,5 @@ nosetests.xml
 venv
 app.db
 nafldapp.log*
+
+.vscode
