@@ -1,0 +1,367 @@
+# Translations template for PROJECT.
+# Copyright (C) 2023 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2023.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2023-12-27 19:40+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.14.0\n"
+
+#: app/__init__.py:22
+msgid "Please log in to access this page."
+msgstr ""
+
+#: app/forms.py:10 app/forms.py:16
+msgid "Username"
+msgstr ""
+
+#: app/forms.py:11 app/forms.py:18 app/forms.py:40
+msgid "Password"
+msgstr ""
+
+#: app/forms.py:12
+msgid "Remember Me"
+msgstr ""
+
+#: app/forms.py:13 app/templates/login.html:5
+msgid "Sign In"
+msgstr ""
+
+#: app/forms.py:17 app/forms.py:36
+msgid "Email"
+msgstr ""
+
+#: app/forms.py:21 app/templates/register.html:5
+msgid "Register"
+msgstr ""
+
+#: app/forms.py:27
+msgid "Please use a different username."
+msgstr ""
+
+#: app/forms.py:33
+msgid "Please use a different email address."
+msgstr ""
+
+#: app/forms.py:37 app/forms.py:43
+msgid "Request Password Reset"
+msgstr ""
+
+#: app/forms.py:42
+msgid "Repeat Password"
+msgstr ""
+
+#: app/forms.py:46 app/templates/details.html:12
+msgid "Gender"
+msgstr ""
+
+#: app/forms.py:47 app/templates/details.html:13
+msgid "Age"
+msgstr ""
+
+#: app/forms.py:48 app/templates/details.html:20
+msgid "Height"
+msgstr ""
+
+#: app/forms.py:49 app/templates/details.html:21
+msgid "Weight"
+msgstr ""
+
+#: app/forms.py:50
+msgid "Body Mass Index"
+msgstr ""
+
+#: app/forms.py:51 app/templates/details.html:23
+msgid "Waist Circumference"
+msgstr ""
+
+#: app/forms.py:52
+msgid "Hip Corcumference"
+msgstr ""
+
+#: app/forms.py:53 app/templates/details.html:14
+msgid "Activity"
+msgstr ""
+
+#: app/forms.py:55 app/templates/details.html:15
+msgid "Smoking"
+msgstr ""
+
+#: app/forms.py:57 app/templates/details.html:32
+msgid "Diabetes"
+msgstr ""
+
+#: app/forms.py:58 app/templates/details.html:33
+msgid "Hypertension"
+msgstr ""
+
+#: app/forms.py:59 app/templates/details.html:34
+msgid "Hyperlipidemia"
+msgstr ""
+
+#: app/forms.py:60 app/templates/details.html:35
+msgid "Metabolic Syndrome"
+msgstr ""
+
+#: app/forms.py:61 app/templates/details.html:41
+msgid "Leukocyte"
+msgstr ""
+
+#: app/forms.py:62 app/templates/details.html:42
+msgid "Hemoglobin"
+msgstr ""
+
+#: app/forms.py:63 app/templates/details.html:43
+msgid "Trombosit"
+msgstr ""
+
+#: app/forms.py:64 app/templates/details.html:44
+msgid "Total Bilirubin"
+msgstr ""
+
+#: app/forms.py:65 app/templates/details.html:45
+msgid "Direct Bilirubin"
+msgstr ""
+
+#: app/forms.py:66 app/templates/details.html:46
+msgid "Mean Corpuscular Volume"
+msgstr ""
+
+#: app/forms.py:67 app/templates/details.html:47
+msgid "Mean Platelet Volume"
+msgstr ""
+
+#: app/forms.py:68 app/templates/details.html:48
+msgid "Ferritin"
+msgstr ""
+
+#: app/forms.py:69 app/templates/details.html:25
+msgid "Systolic Blood Pressure"
+msgstr ""
+
+#: app/forms.py:70 app/templates/details.html:26
+msgid "Diastolic Blood Pressure"
+msgstr ""
+
+#: app/forms.py:71 app/templates/details.html:49
+msgid "Cholesterol"
+msgstr ""
+
+#: app/forms.py:72 app/templates/details.html:50
+msgid "Triglycerides"
+msgstr ""
+
+#: app/forms.py:73 app/templates/details.html:51
+msgid "HDL"
+msgstr ""
+
+#: app/forms.py:74 app/templates/details.html:52
+msgid "LDL"
+msgstr ""
+
+#: app/forms.py:75 app/templates/details.html:53
+msgid "Glucose"
+msgstr ""
+
+#: app/forms.py:76 app/templates/details.html:54
+msgid "Hba1c"
+msgstr ""
+
+#: app/forms.py:77 app/templates/details.html:55
+msgid "AST"
+msgstr ""
+
+#: app/forms.py:78 app/templates/details.html:56
+msgid "ALT"
+msgstr ""
+
+#: app/forms.py:79 app/templates/details.html:57
+msgid "ALP"
+msgstr ""
+
+#: app/forms.py:80 app/templates/details.html:58
+msgid "GGT"
+msgstr ""
+
+#: app/forms.py:81 app/templates/details.html:59
+msgid "Albumin"
+msgstr ""
+
+#: app/forms.py:82 app/templates/details.html:60
+msgid "LDH"
+msgstr ""
+
+#: app/forms.py:83 app/templates/details.html:61
+msgid "Ceruloplasmin"
+msgstr ""
+
+#: app/forms.py:84 app/templates/details.html:62
+msgid "TSH"
+msgstr ""
+
+#: app/forms.py:85 app/templates/details.html:63
+msgid "BUN"
+msgstr ""
+
+#: app/forms.py:86 app/templates/details.html:64
+msgid "Creatinine"
+msgstr ""
+
+#: app/forms.py:87
+msgid "Protein"
+msgstr ""
+
+#: app/forms.py:88 app/templates/details.html:66
+msgid "INR"
+msgstr ""
+
+#: app/forms.py:89
+msgid "Submit"
+msgstr ""
+
+#: app/routes.py:25
+msgid "Invalid username or password"
+msgstr ""
+
+#: app/routes.py:44
+msgid "Regiatration complete! Please log in."
+msgstr ""
+
+#: app/routes.py:58
+msgid "Check your email for instructions to reset your password"
+msgstr ""
+
+#: app/routes.py:74
+msgid "Your password has been reset."
+msgstr ""
+
+#: app/routes.py:153
+msgid "Your data has been submitted."
+msgstr ""
+
+#: app/routes.py:197
+msgid "You have a high risk of developing NASH."
+msgstr ""
+
+#: app/routes.py:200
+msgid "You have a low risk of developing NASH."
+msgstr ""
+
+#: app/templates/404.html:4
+msgid "File Not Found"
+msgstr ""
+
+#: app/templates/404.html:5
+msgid "Back"
+msgstr ""
+
+#: app/templates/base.html:9
+msgid "Welcome to the NAFLD APP"
+msgstr ""
+
+#: app/templates/base.html:27
+msgid "Home"
+msgstr ""
+
+#: app/templates/base.html:30
+msgid "Past Patients"
+msgstr ""
+
+#: app/templates/base.html:36
+msgid "Login"
+msgstr ""
+
+#: app/templates/base.html:40
+msgid "Logout"
+msgstr ""
+
+#: app/templates/details.html:6
+msgid "Details for Patient No. "
+msgstr ""
+
+#: app/templates/details.html:9
+msgid "Overview of the Patient"
+msgstr ""
+
+#: app/templates/details.html:17
+msgid "Vital Signs of the Patient"
+msgstr ""
+
+#: app/templates/details.html:22
+msgid "BMI"
+msgstr ""
+
+#: app/templates/details.html:24
+msgid "Hip Circumference"
+msgstr ""
+
+#: app/templates/details.html:29 app/templates/index.html:86
+msgid "Medical History"
+msgstr ""
+
+#: app/templates/details.html:38
+msgid "Laboratory Data"
+msgstr ""
+
+#: app/templates/details.html:65
+msgid "Total Protein"
+msgstr ""
+
+#: app/templates/index.html:12
+msgid "Personal Details"
+msgstr ""
+
+#: app/templates/index.html:88
+msgid "Does the patient has Diabetes?"
+msgstr ""
+
+#: app/templates/index.html:97
+msgid "Does the patient has Hypertension?"
+msgstr ""
+
+#: app/templates/index.html:106
+msgid "Does the patient has Hyperlipidemia?"
+msgstr ""
+
+#: app/templates/index.html:115
+msgid "Does the patient has Metabolic Syndrome?"
+msgstr ""
+
+#: app/templates/index.html:124
+msgid "Hematology"
+msgstr ""
+
+#: app/templates/login.html:7
+msgid "New User?"
+msgstr ""
+
+#: app/templates/login.html:7
+msgid "Click to Register!"
+msgstr ""
+
+#: app/templates/login.html:7
+msgid "Forgot Your Password?"
+msgstr ""
+
+#: app/templates/login.html:7
+msgid "Click to Reset It"
+msgstr ""
+
+#: app/templates/reset_password.html:5
+msgid "Reset Your Password"
+msgstr ""
+
+#: app/templates/reset_password_request.html:5
+msgid "Reset Password"
+msgstr ""
+

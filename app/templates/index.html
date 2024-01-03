@@ -1,0 +1,360 @@
+{% extends "base.html" %}
+{% import "bootstrap_wtf.html" as wtf %}
+
+{% block content %}
+
+<div class="row">
+    <div class="col-75">
+        <form method="POST" action="">
+            {{ form.hidden_tag() }}
+             <div class="row">
+                <div class="form-group col-25">
+                    <h3>{{ _('Personal Details') }}</h3>
+                    <hr>
+                    {{ wtf.form_field(form.gender) }}
+                    {% if form.gender.errors %}
+                    <ul class="errors">
+                        {% for error in form.gender.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.age) }}
+                    {% if form.age.errors %}
+                    <ul class="errors">
+                        {% for error in form.age.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.height) }}
+                    {% if form.height.errors %}
+                    <ul class="errors">
+                        {% for error in form.height.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.weight) }}
+                    {% if form.weight.errors %}
+                    <ul class="errors">
+                        {% for error in form.weight.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.waist_circumference) }}
+                    {% if form.waist_circumference.errors %}
+                    <ul class="errors">
+                        {% for error in form.waist_circumference.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.hip_circumference) }}
+                    {% if form.hip_circumference.errors %}
+                    <ul class="errors">
+                        {% for error in form.hip_circumference.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.activity) }}
+                    {% if form.activity.errors %}
+                    <ul class="errors">
+                        {% for error in form.activity.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.smoking) }}
+                    {% if form.smoking.errors %}
+                    <ul class="errors">
+                        {% for error in form.smoking.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    <h3>{{ _('Medical History') }}</h3>
+                    <hr>
+					<p>{{ _('Does the patient has Diabetes?') }}</p>
+                    {{ wtf.form_field(form.diabetes) }}
+                    {% if form.diabetes.errors %}
+                    <ul class="errors">
+                        {% for error in form.diabetes.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    <p>{{ _('Does the patient has Hypertension?') }}</p>
+                    {{ wtf.form_field(form.hypertension) }}
+                    {% if form.hypertension.errors %}
+                    <ul class="errors">
+                        {% for error in form.hypertension.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    <p>{{ _('Does the patient has Hyperlipidemia?') }}</p>
+                    {{ wtf.form_field(form.hyperlipidemia) }}
+                     {% if form.hyperlipidemia.errors %}
+                    <ul class="errors">
+                        {% for error in form.hyperlipidemia.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    <p>{{ _('Does the patient has Metabolic Syndrome?') }}</p>
+                    {{ wtf.form_field(form.ms) }}
+                    {% if form.ms.errors %}
+                    <ul class="errors">
+                        {% for error in form.ms.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    <h3>{{ _('Hematology') }}</h3>
+                    <hr>
+                    {{ wtf.form_field(form.leukocyte) }}
+                    {% if form.leukocyte.errors %}
+                    <ul class="errors">
+                        {% for error in form.leukocyte.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.hemoglobin) }}
+                    {% if form.hemoglobin.errors %}
+                    <ul class="errors">
+                        {% for error in form.hemoglobin.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.trombosit) }}
+                    {% if form.trombosit.errors %}
+                    <ul class="errors">
+                        {% for error in form.trombosit.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.total_bilirubin) }}
+                    {% if form.total_bilirubin.errors %}
+                    <ul class="errors">
+                        {% for error in form.total_bilirubin.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.direct_bilirubin) }}
+                    {% if form.direct_bilirubin.errors %}
+                    <ul class="errors">
+                        {% for error in form.direct_bilirubin.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.mcv) }}
+                    {% if form.mcv.errors %}
+                    <ul class="errors">
+                        {% for error in form.mcv.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.mpv) }}
+                    {% if form.mpv.errors %}
+                    <ul class="errors">
+                        {% for error in form.mpv.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.ferritin) }}
+                    {% if form.ferritin.errors %}
+                    <ul class="errors">
+                        {% for error in form.ferritin.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+                <div class="col-25">
+                    <h3>Blood Pressure Levels</h3>
+                    <hr>
+                    {{ wtf.form_field(form.sbp) }}
+                    {% if form.sbp.errors %}
+                    <ul class="errors">
+                        {% for error in form.sbp.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.dbp) }}
+                    {% if form.dbp.errors %}
+                    <ul class="errors">
+                        {% for error in form.dbp.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.cholesterol) }}
+                    {% if form.cholesterol.errors %}
+                    <ul class="errors">
+                        {% for error in form.cholesterol.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.triglycerides) }}
+                    {% if form.triglycerides.errors %}
+                    <ul class="errors">
+                        {% for error in form.triglycerides.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.hdl) }}
+                    {% if form.hdl.errors %}
+                    <ul class="errors">
+                        {% for error in form.hdl.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.ldl) }}
+                    {% if form.ldl.errors %}
+                    <ul class="errors">
+                        {% for error in form.ldl.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    <h3>Blood Sugar Levels</h3>
+                    <hr>
+                    {{ wtf.form_field(form.glucose) }}
+                    {% if form.glucose.errors %}
+                    <ul class="errors">
+                        {% for error in form.glucose.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.hba1c) }}
+                    {% if form.hba1c.errors %}
+                    <ul class="errors">
+                        {% for error in form.hba1c.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    <h3>Enzyme Levels</h3>		
+                    <hr>
+                    {{ wtf.form_field(form.ast) }}
+                    {% if form.ast.errors %}
+                    <ul class="errors">
+                        {% for error in form.ast.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.alt) }}
+                    {% if form.alt.errors %}
+                    <ul class="errors">
+                        {% for error in form.alt.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.alp) }}
+                    {% if form.alp.errors %}
+                    <ul class="errors">
+                        {% for error in form.alp.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.ggt) }}
+                    {% if form.ggt.errors %}
+                    <ul class="errors">
+                        {% for error in form.ggt.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.albumin) }}
+                    {% if form.albumin.errors %}
+                    <ul class="errors">
+                        {% for error in form.albumin.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.ldh) }}
+                    {% if form.ldh.errors %}
+                    <ul class="errors">
+                        {% for error in form.ldh.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.ceruloplasmin) }}
+                    {% if form.ceruloplasmin.errors %}
+                    <ul class="errors">
+                        {% for error in form.ceruloplasmin.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    <h3>Hormone Levels</h3>
+                    <hr>
+                    {{ wtf.form_field(form.tsh) }}
+                    {% if form.tsh.errors %}
+                    <ul class="errors">
+                        {% for error in form.tsh.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.bun) }}
+                    {% if form.bun.errors %}
+                    <ul class="errors">
+                        {% for error in form.bun.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.creatinine) }}
+                    {% if form.creatinine.errors %}
+                    <ul class="errors">
+                        {% for error in form.creatinine.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+                <div class="col-25">
+                    <h3>Other Values</h3>	
+                    <hr>
+                    {{ wtf.form_field(form.protein) }}
+                    {% if form.protein.errors %}
+                    <ul class="errors">
+                        {% for error in form.protein.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {{ wtf.form_field(form.inr) }}
+                    {% if form.inr.errors %}
+                    <ul class="errors">
+                        {% for error in form.inr.errors %}
+                        <li>{{ error }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary">{{ _('Submit') }}</button>
+        </form>
+{% endblock %}

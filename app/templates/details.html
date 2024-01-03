@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% import "bootstrap_wtf.html" as wtf %}
+
+{% block content %}
+
+<h3>{{ _('Details for Patient No. ' ) }} {{ patient.id }}</h3>
+<hr>
+
+<h4>{{ _('Overview of the Patient') }}</h4>
+<hr>
+
+<div><p>{{ _('Gender') }}: {{ patient.gender }}</p></div>
+<div><p>{{ _('Age') }}: {{ patient.age }}</p></div>
+<div><p>{{ _('Activity') }}: {{ patient.activity }}</p></div>
+<div><p>{{ _('Smoking') }}: {{ patient.smoking }}</p></div>
+
+<h4>{{ _('Vital Signs of the Patient') }}</h4>
+<hr>
+
+<div><p>{{ _('Height') }}: {{ vital_sign.height }}</p></div>
+<div><p>{{ _('Weight') }}: {{ vital_sign.weight }}</p></div>
+<div><p>{{ _('BMI') }}: {{ vital_sign.bmi }}</p></div>
+<div><p>{{ _('Waist Circumference') }}: {{ vital_sign.waist_circumference }}</p></div>
+<div><p>{{ _('Hip Circumference') }}: {{ vital_sign.hip_circumference }}</p></div>
+<div><p>{{ _('Systolic Blood Pressure') }}: {{ vital_sign.sbp }}</p></div>
+<div><p>{{ _('Diastolic Blood Pressure') }}: {{ vital_sign.dbp }}</p></div>
+
+
+<h4>{{ _('Medical History') }}</h4>
+<hr>
+
+<div><p>{{ _('Diabetes') }}: {{ medical_history.diabetes }}</p></div>
+<div><p>{{ _('Hypertension') }}: {{ medical_history.hypertension }}</p></div>
+<div><p>{{ _('Hyperlipidemia') }}: {{ medical_history.hyperlipidemia }}</p></div>
+<div><p>{{ _('Metabolic Syndrome') }}: {{ medical_history.metabolic_syndrome }}</p></div>
+
+
+<h4>{{ _('Laboratory Data') }}</h4>
+<hr>
+
+<div><p>{{ _('Leukocyte') }}: {{ laboratory.leukocyte }}</p></div>
+<div><p>{{ _('Hemoglobin') }}: {{ laboratory.hemoglobin }}</p></div>
+<div><p>{{ _('Trombosit') }}: {{ laboratory.trombosit }}</p></div>
+<div><p>{{ _('Total Bilirubin') }}: {{ laboratory.total_bilirubin }}</p></div>
+<div><p>{{ _('Direct Bilirubin') }}: {{ laboratory.direct_bilirubin }}</p></div>
+<div><p>{{ _('Mean Corpuscular Volume') }}: {{ laboratory.mcv }}</p></div>
+<div><p>{{ _('Mean Platelet Volume') }}: {{ laboratory.mpv }}</p></div>
+<div><p>{{ _('Ferritin') }}: {{ laboratory.ferritin }}</p></div>
+<div><p>{{ _('Cholesterol') }}: {{ laboratory.cholesterol }}</p></div>
+<div><p>{{ _('Triglycerides') }}: {{ laboratory.triglycerides }}</p></div>
+<div><p>{{ _('HDL') }}: {{ laboratory.hdl }}</p></div>
+<div><p>{{ _('LDL') }}: {{ laboratory.ldl }}</p></div>
+<div><p>{{ _('Glucose') }}: {{ laboratory.glucose }}</p></div>
+<div><p>{{ _('Hba1c') }}: {{ laboratory.hba1c }}</p></div>
+<div><p>{{ _('AST') }}: {{ laboratory.ast }}</p></div>
+<div><p>{{ _('ALT') }}: {{ laboratory.alt }}</p></div>
+<div><p>{{ _('ALP') }}: {{ laboratory.alp }}</p></div>
+<div><p>{{ _('GGT') }}: {{ laboratory.ggt }}</p></div>
+<div><p>{{ _('Albumin') }}: {{ laboratory.albumin }}</p></div>
+<div><p>{{ _('LDH') }}: {{ laboratory.ldh }}</p></div>
+<div><p>{{ _('Ceruloplasmin') }}: {{ laboratory.ceruloplasmin }}</p></div>
+<div><p>{{ _('TSH') }}: {{ laboratory.tsh }}</p></div>
+<div><p>{{ _('BUN') }}: {{ laboratory.bun }}</p></div>
+<div><p>{{ _('Creatinine') }}: {{ laboratory.creatinine }}</p></div>
+<div><p>{{ _('Total Protein') }}: {{ laboratory.protein }}</p></div>
+<div><p>{{ _('INR') }}: {{ laboratory.inr }}</p></div>
+  
+{% endblock %} 

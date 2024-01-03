@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% import "bootstrap_wtf.html" as wtf %}
+
+{% block content %}
+    <h2>{{ _('Prediction') }}</h2>
+    <hr>
+    <p>{{ _('The prediction of the algorithm for this patient:') }} {{ prediction_text }}</p>
+    <h2>{{ _('Alternative non-invasive evaluation indexes') }}</h2>
+    <hr>
+    <p>{{ _('Based on the data provided we have calculated three evaluation indexes.') }}</p>
+    <h3>{{ _('Fatty Liver Index (FLI)') }}</h3>
+    <hr>
+    <ul>
+        <li>If the FLI index is below 30, there is a high probability that the patient doesn't have a fatty liver.</li>
+        <li>If the FLI index is between 30 and 60, then it is recommended to perform additional examinations such as ultrasound imaging.</li>
+        <li>If the FLI index is above 60, then there is a high probability that the patient has a fatty liver.</li>
+    </ul>
+    <p>{{ _('The FLI index for this patient is') }} {{ FLI }}.</p>  
+    <h3>{{ _('Hepatic Steatosis Index (HSI)') }}</h3>
+    <hr>
+    <ul>
+        <li>{{ _('If the HSI index is below 30, then there is a low risk that the patient has hepatic steatosis.') }}</li>
+        <li>{{ _('If the HSI index is between 30 and 36, then there is an intermediate risk that the patient has hepatic steatosis.') }}</li>
+        <li>{{ _('If the HSI index is above 36, then there is a high risk that the patient has hepatic steatosis') }}</li>
+    </ul>
+    <p>{{ _('The HSI index for this patient is') }} {{ HSI }}.</p>  
+    <h3>{{ _('ZJU Index') }}</h3>
+    <hr>
+    <p>{{ _('The ZJU index for this patient is') }} {{ zju }}.</p>      
+    <p><a href="{{ url_for('main.index') }}">{{ _('Back') }}</a></p>
+{% endblock %}

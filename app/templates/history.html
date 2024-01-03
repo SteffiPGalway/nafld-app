@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% import "bootstrap_wtf.html" as wtf %}
+
+{% block content %}
+<h2>{{ _('Overview of Patients') }}</h2>
+<hr>
+<table id="data" class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>{{ _('Gender') }}</th>
+            <th>{{ _('Age') }}</th>
+            <th>{{ _('Activity') }}</th>
+            <th>{{ _('Smoking') }}</th>
+            <th>{{ _('Created at') }}</th>
+            <th>{{ _('More Patient Details') }}</th>
+        </tr> 
+    </thead>
+    <tbody>
+        {% for patient in patients %}
+    <tr>
+        <td>{{ patient.id }}</td>
+        <td>{{ patient.gender }}</td>
+        <td>{{ patient.age}}</td>
+        <td>{{ patient.activity }}</td>
+        <td>{{ patient.smoking }}</td>
+        <td>{{ patient.created }}</td> 
+        <td class="td-actions text-right"><a href="{{ url_for('main.details', id=patient.id) }}">{{ _('Click here to view more patient details') }}</a></td>
+    </tr> 
+    {% endfor %}  
+    </tbody>                                              
+</table>
+{% endblock %}             
