@@ -6,6 +6,18 @@
 2. Activate local environment. Run `. \venv\scripts\activate` on windows or `. venv/bin/activate` on Mac/ Linux
 3. Install dependencies. Run `pip install -r requirements.txt`
 
+## Testing Reset Password Functionality
+
+To set up the email server, you will need to configure the followings settings:
+
+1. export MAIL_SERVER=<smtp server>
+2. export export MAIL_PORT=587
+3. export MAIL_USE_TLS=1
+4. export MAIL_USERNAME=<your-username>
+5. export MAIL_PASSWORD=<your-password>
+
+For Windows, use set instead of export.
+
 ## Home Page
 
 ![Screenshot 1](/Images/home.png)
