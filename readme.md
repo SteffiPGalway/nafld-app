@@ -6,10 +6,30 @@
 2. Activate local environment. Run `. \venv\scripts\activate` on windows or `. venv/bin/activate` on Mac/ Linux
 3. Install dependencies. Run `pip install -r requirements.txt`
 
+## Home Page
+
 ![Screenshot 1](/Images/home.png)
+
+## Sign in Page
+
 ![Screenshot 2](/Images/login.png)
+
+## Register Page
+
 ![Screenshot 3](/Images/register.png)
+
+## Reset Password Page
+
 ![Screenshot 4](/Images/reset-password.png)
+
+## NAFLD Form
+
 ![Screenshot 5](/Images/form.png)
+
+## History Page
+
 ![Screenshot 6](/Images/history.png)
+
+## Details Page
+
 ![Screenshot 7](/Images/details.png)
