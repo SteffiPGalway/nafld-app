@@ -26,6 +26,10 @@
 
 ![Screenshot 5](/Images/form.png)
 
+## Result page
+
+![Screenshot 6](/Images/result.png)
+
 ## History Page
 
 ![Screenshot 6](/Images/history.png)
