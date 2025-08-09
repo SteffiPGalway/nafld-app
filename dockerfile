@@ -13,5 +13,5 @@ COPY . .
 
 RUN chmod a+x boot.sh
 
-EXPOSE 5000
+EXPOSE 6000
 ENTRYPOINT ["./boot.sh"]
